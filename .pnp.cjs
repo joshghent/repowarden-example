@@ -33,7 +33,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/parser", "virtual:92314cf650af4df96b038611777244b2a03c9fd34859e8b710561fffc9ad76ebb9be1ce6fe900a2a7f0b05a611195e3ca8815dfb204071c1c77083e55cc6fdae#npm:6.19.0"],\
           ["date-fns", "npm:3.2.0"],\
           ["eslint", "npm:8.56.0"],\
-          ["lodash-es", "npm:4.17.21"],\
+          ["lodash-es", "npm:4.17.23"],\
           ["repowarden-example", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.3.3#optional!builtin<compat/typescript>::version=5.3.3&hash=e012d7"],\
           ["vitest", "virtual:92314cf650af4df96b038611777244b2a03c9fd34859e8b710561fffc9ad76ebb9be1ce6fe900a2a7f0b05a611195e3ca8815dfb204071c1c77083e55cc6fdae#npm:1.2.0"],\
@@ -2114,10 +2114,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["lodash-es", [\
-      ["npm:4.17.21", {\
-        "packageLocation": "../../.yarn/berry/cache/lodash-es-npm-4.17.21-b45832dfce-10c0.zip/node_modules/lodash-es/",\
+      ["npm:4.17.23", {\
+        "packageLocation": "../../.yarn/berry/cache/lodash-es-npm-4.17.23-b4279789e6-10c0.zip/node_modules/lodash-es/",\
         "packageDependencies": [\
-          ["lodash-es", "npm:4.17.21"]\
+          ["lodash-es", "npm:4.17.23"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2689,7 +2689,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/parser", "virtual:92314cf650af4df96b038611777244b2a03c9fd34859e8b710561fffc9ad76ebb9be1ce6fe900a2a7f0b05a611195e3ca8815dfb204071c1c77083e55cc6fdae#npm:6.19.0"],\
           ["date-fns", "npm:3.2.0"],\
           ["eslint", "npm:8.56.0"],\
-          ["lodash-es", "npm:4.17.21"],\
+          ["lodash-es", "npm:4.17.23"],\
           ["repowarden-example", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.3.3#optional!builtin<compat/typescript>::version=5.3.3&hash=e012d7"],\
           ["vitest", "virtual:92314cf650af4df96b038611777244b2a03c9fd34859e8b710561fffc9ad76ebb9be1ce6fe900a2a7f0b05a611195e3ca8815dfb204071c1c77083e55cc6fdae#npm:1.2.0"],\
